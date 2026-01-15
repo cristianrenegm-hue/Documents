@@ -1,0 +1,56 @@
+﻿[Options]
+Version=1
+StateName=ALL
+TabType=0
+Frozen=0
+SortBy=0
+ShowExt=0
+ShowAllFiles=0
+ShowOneOnly=0
+Zoom=2
+ShowFolderIcons=1
+SortByGroup=1
+ShowParentFolders=0
+ShowMissingFiles=1
+TabColor=$FFDA833A
+CustomTabColor=0
+TabIcon=-729
+TabName=ALL
+ViewIndex=0
+Hidden=0
+ScrollerPos=0
+ShowPreview=1
+ShowThumbnails=1
+LastTabIndex=0
+FilterTags=
+FilterText=
+FilterExt=
+TabWidth=200
+TabHeight=950
+RememberTabSize=0
+TabAspectCoef=0
+Views=0|1|3
+
+[Data]
+DataType=0
+BaseNodeType=0
+
+[DataFolders]
+Count=1
+FolderName_0=
+NodePathID_0=0
+NodePath_0=
+
+[Folders]
+Count=10
+0=
+1=/-101/0/proyecto actual
+2=/-120/0/archivos recientes
+3=1022|
+4=1022|generators
+5=1017|
+6=1017|arpeggiator
+7=1017|arpeggiator\2 notes
+8=1017|arpeggiator\3 notes
+9=c:\users\marcos\documents\image-line\fl studio\audio
+

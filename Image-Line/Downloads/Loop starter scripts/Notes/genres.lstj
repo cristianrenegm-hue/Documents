@@ -1,0 +1,1686 @@
+{
+    "version": "0.0.0",
+    "compatible_from": "0.0.0",
+    "fl_version": "25.2.0",
+    "genres": {
+        "Afrobeats": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Afrobeats default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Hand drums": 1,
+                "Open hat": 0.9,
+                "Ride": 0.9,
+                "Percussion": 1,
+                "Ghost snare": 1,
+                "Clap": 1,
+                "Sub kick": 0.9
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Rim"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Ghost Snare"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Hand drums 1", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Hand drums 2"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 2],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.5,
+                "Minor Natural (Aeolian)": 0.5
+            },
+            "default_tempo": 100,
+            "tempo_range": [96, 105],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {
+                "oneshots": {
+                    "Kick": -2, 
+                    "Snare": -2,
+                    "Clap": -2,
+                    "Closed hat": -3,
+                    "Ghost snare": 6,
+                    "Rim": 1
+                }
+            }, 
+            "content": [
+
+            ]
+        },
+        "Amapiano": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Amapiano default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Hand drums": 1,
+                "Open hat": 0.9,
+                "Ride": 0.9,
+                "Percussion": 1,
+                "Ghost snare": 1,
+                "Clap": 1,
+                "Sub kick": 0.9
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat", "Shaker", "Brush"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Ghost Snare", "Rim"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Hand drums"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Low floor tom", "Cymbals"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 2],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.5,
+                "Minor Natural (Aeolian)": 0.5
+            },
+            "default_tempo": 115,
+            "tempo_range": [110, 121],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {
+                "oneshots": {
+                    "Kick": -2, 
+                    "Snare": -2,
+                    "Clap": -2,
+                    "Closed hat": -3,
+                    "Ghost snare": 6,
+                    "Rim": 1
+                }
+            }, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "Boom bap": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Boom bap default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Ride": 0.9,
+                "Tom": 1,
+                "Percussion": 1,
+                "Clap": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat", "Cymbals"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals", "Ride", "Shaker"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.5,
+                "Minor Natural (Aeolian)": 0.5
+            },
+            "default_tempo": 90,
+            "tempo_range": [86, 95],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+
+            ]
+        },
+        "D&B": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "D&B default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Ghost snare": 1,
+                "Open hat": 1,
+                "Ride": 0.9,
+                "Percussion": 0.9
+            },
+            "min_onsets": {},
+            "size": [5, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat", "Tambourine", "Ride"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Ghost snare", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.4,
+                "Minor Natural (Aeolian)": 0.6
+            },
+            "default_tempo": 174,
+            "tempo_range": [168, 181],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "Drill": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Drill default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Ghost snare": 1,
+                "Ride": 0.9
+            },
+            "min_onsets": {},
+            "size": [5, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Ghost snare", "Rim", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals", "Shaker"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 2],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.4,
+                "Minor Natural (Aeolian)": 0.6
+            },
+            "default_tempo": 140,
+            "tempo_range": [135, 146],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "Dubstep": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Dubstep default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 1,
+                "Ride": 0.8,
+                "Percussion": 1,
+                "Clap": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals", "SFX"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {}, 
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.3,
+                "Minor Natural (Aeolian)": 0.7
+            },
+            "default_tempo": 140,
+            "tempo_range": [137, 144],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "EDM": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "EDM default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 0.9,
+                "Ride": 0.8,
+                "Percussion": 0.9,
+                "Clap": 1
+            },
+            "min_onsets": {
+                "Kick": 2,
+                "Snare": 1,
+                "Tom": 0,
+                "Percussion": 0,
+                "Ride": 0
+            },
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat", "Shaker"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Ride"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.5,
+                "Minor Natural (Aeolian)": 0.5
+            },
+            "default_tempo": 128,
+            "tempo_range": [122, 136],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "Hip hop": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Hip hop default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 1,
+                "Percussion": 1,
+                "Ride": 0.9,
+                "Clap": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals", "Ride"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.5,
+                "Minor Natural (Aeolian)": 0.5
+            },
+            "default_tempo": 90,
+            "tempo_range": [86, 95],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "House": {
+            "weight": 1,
+            "templates": [
+                {
+                    "name": "House default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 0.9,
+                "Percussion": 0.9,
+                "Ride": 0.8,
+                "Clap": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals", "Ride"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.7,
+                "Minor Natural (Aeolian)": 0.3
+            },
+            "default_tempo": 128,
+            "tempo_range": [122, 136],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "Lo-fi": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Lo-fi default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 1,
+                "Percussion": 1,
+                "Ride": 0.9,
+                "Clap": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.5,
+                "Minor Natural (Aeolian)": 0.5
+            },
+            "default_tempo": 80,
+            "tempo_range": [76, 85],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+            ]
+        },
+        "Pop": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Pop default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 0.9,
+                "Percussion": 0.9,
+                "Ride": 0.8,
+                "Clap": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals", "Ride"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.5,
+                "Minor Natural (Aeolian)": 0.5
+            },
+            "default_tempo": 120,
+            "tempo_range": [115, 126],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+            ]
+        },
+        "R&B": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "R&B default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 1,
+                "Percussion": 1,
+                "Ride": 0.9,
+                "Clap": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Tom"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Cymbals"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.2,
+                "Minor Natural (Aeolian)": 0.8
+            },
+            "default_tempo": 90,
+            "tempo_range": [86, 95],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+            ]
+        },
+        "Techno": {
+            "weight": 0.8,
+            "templates": [
+                {
+                    "name": "Techno default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Tom": 0.9,
+                "Percussion": 0.9,
+                "Ride": 0.9,
+                "Clap": 1
+            },
+            "min_onsets": {
+            },
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Clap", "Snare"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat", "Shaker"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Rim"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Ride", "Cymbals"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Major (Ionian)": 0.2,
+                "Minor Natural (Aeolian)": 0.8
+            },
+            "default_tempo": 128,
+            "tempo_range": [122, 136],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        },
+        "Trap": {
+            "weight": 0.9,
+            "templates": [
+                {
+                    "name": "Trap default",
+                    "tiers": ["free", "pro"],
+                    "channels": [
+                        {"channel": "Audio", "tool": "Audio", "label": "Drums", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Melodic", "generate": true},
+                        {"channel": "Audio", "tool": "Audio", "label": "Elements", "generate": true},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 1", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 2", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 3", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 4", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 5", "generate": false},
+                        {"channel": "Sampler", "tool": "Drum", "label": "Kit 6", "generate": false}
+                    ]
+                }
+            ],
+            "kit": {
+                "Kick": 1,
+                "Snare": 1,
+                "Closed hat": 1,
+                "Open hat": 1,
+                "Ghost snare": 1,
+                "Tom": 0.9,
+                "Percussion": 1,
+                "Ride": 0.9,
+                "Clap": 1,
+                "Sub kick": 1
+            },
+            "min_onsets": {},
+            "size": [4, null],
+            "oneshot_channels": {
+                "Kit 1": {
+                    "must": [],
+                    "options": ["Kick"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "1"
+                },
+                "Kit 2": {
+                    "must": [],
+                    "options": ["Snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "2"
+                },
+                "Kit 3": {
+                    "must": [],
+                    "options": ["Closed hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "3"
+                },
+                "Kit 4": {
+                    "must": [],
+                    "options": ["Open hat"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "4"
+                },
+                "Kit 5": {
+                    "must": [],
+                    "options": ["Ghost snare", "Clap"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "5"
+                },
+                "Kit 6": {
+                    "must": [],
+                    "options": ["Shaker", "Percussion"],
+                    "not": [],
+                    "extra": {},
+                    "query_metrics": {},
+                    "pitch_shift": false,
+                    "free_collection": "6"
+                }
+            },
+            "loop_channels": {},
+            "pitch_shift_channel_types": {"loop": [], "oneshot": []}, 
+            "default_timesig": [4, 4],
+            "default_scaling": ["bar", 1],
+            "preset_scaling": ["bar", 1],
+            "default_mode": {
+                "Minor Natural (Aeolian)": 1
+            },
+            "default_tempo": 140,
+            "tempo_range": [135, 146],
+            "default_swing": 0,
+            "swing_range": [0, 0],
+            "volume_target_adjustments": {}, 
+            "content": [
+                "loops",
+                "oneshots"
+            ]
+        }
+    },
+    "default_genre": "EDM",
+    "query_name_prefix": "Loop Starter - ",
+    "query_name_midfixes": {
+        "oneshot": " | One-Shots | ",
+        "loop": " | Loops | "
+    },
+    "query_collections": {
+        "pro": {
+            "oneshot": "",
+            "loop": ""
+        },
+        "full": {
+            "oneshot": "",
+            "loop": ""
+        }
+    },
+    "loop_channels": {
+        "Drums": {
+            "must": ["Kick"],
+            "options": ["Drums stripped", "Kick"],
+            "not": ["Song starter"],
+            "extra": [],
+            "query_metrics": {},
+            "reverse_fallback_or": ["Drums stripped"],
+            "loudness_adjustment": -1,
+            "pitch_shift": false,
+            "free_collection": "Drums"
+        },
+        "Melodic": {
+            "must": ["Music loop"],
+            "options": ["synths", "keys", "guitars", "strings", "vocals", "wind & brass", "bass"],
+            "not": ["Song starter"],
+            "extra": [],
+            "query_metrics": {},
+            "reverse_fallback_or": ["Music loop"],
+            "pitch_shift": true,
+            "free_collection": "Melodic"
+        },
+        "Elements": {
+            "must": [],
+            "options": ["Tops", "SFX", "Synth FX", "Shaker"], 
+            "not": ["Song starter"],
+            "extra": [],
+            "query_metrics": {},
+            "reverse_fallback_or": ["Tops"],
+            "loudness_adjustment": 2.3,
+            "pitch_shift": false,
+            "free_collection": "Extras"
+        }
+    },
+    "reverse_query_tags_inferred": {
+        "loop_compulsory": [],
+        "loop_optional_main": [
+            "Drums stripped", "Music loop", "Tops", "Multi", "Songstarter", "Drums full"
+        ],
+        "loop_optional_class": [
+            "Keys", "Strings", "Guitars", "Synths", "Vocals", "Wind & brass", "SFX", "FX", "Drums", 
+            "Percussion", "Bass", "Sample chops"
+        ],
+        "loop_optional_attribute": [
+            "Chords", "Melody", "Rhythm", "Vocal chops", "Arpeggio", "Breaks", "Pad", "Lead", "Fill"
+        ],
+        "loop_exclude": [],
+        "multi": "Multi",
+        "oneshot_compulsory": [],
+        "oneshot_exclude": []
+    },
+    "sample_type": {
+        "oneshot": "oneshots",
+        "loop": "loop"
+    },
+    "query_metrics_global": {
+        "loop": {
+            "sample_confidence":  20
+        },
+        "oneshot": {
+        }
+    },
+    "loop_names_from_sample": {
+        "group": [
+            "Drums stripped", "Tops", "Drums full"
+        ],
+        "class_avoids": [
+            "Multi"
+        ], 
+        "class1": [
+            "SFX", "FX", "Keys", "Percussion", "Drums", "Pitched Percussion", "Strings", "Guitars", 
+            "Synths", "Vocals", "Wind & brass"
+        ],
+        "class2": [
+            "SFX", "FX", "Keys", "Percussion", "Drums", "Pitched Percussion", "Strings", "Guitars", 
+            "Synths", "Vocals", "Wind & brass", "Bass"
+        ],
+        "attribute1": [
+            "Bass", "Chords", "Lead", "Rhythm", "Vocal chops", "Arpeggio", "Breaks", "Melody"
+        ],
+        "attribute2": [
+            "Chords", "Lead", "Rhythm", "Chops", "Arpeggio", "Breaks", "Melody", "Fill", "Stab"
+        ],
+        "attribute3": [
+            "Melody", "Bass", "Pad"
+        ],
+        "final": [
+            "Music loop"
+        ],
+        "depluralise": [
+            "Drums", "Strings", "Guitars", "Synths", "Vocals"
+        ],
+        "maps": {
+            "Pitched percussion": "Percussion",
+            "Guitars": "Guitar",
+            "Arpeggio": "Arp",
+            "Vocal chops": "Chops"
+        }
+    },
+    "supported_flc_tags": [
+        "Kick",
+        "Snare",
+        "Ghost snare",
+        "Clap",
+        "Tom",
+        "Closed hat",
+        "Open hat",
+        "Ride",
+        "Percussion",
+        "Shaker",
+        "Hand drums"
+    ],
+    "special_tags": {
+        "Sub kick": {
+            "must": ["Kick", "808", "Sub"],
+            "not": []
+        }
+    },
+    "global_loudness_targets": {
+        "oneshot": -20,
+        "loop": -24,
+        "oneshots": {
+            "Kick": -14,
+            "Rim": -24,
+            "Shaker": -23,
+            "Snare": -18,
+            "Ghost snare": -28,
+            "Clap": -18,
+            "Tom": -23,
+            "Closed hat": -24,
+            "Open hat": -26,
+            "Ride": -32,
+            "Cymbals": -32, 
+            "Percussion": -27,
+            "Hand drums": -21,
+            "Sub kick": -18,
+            "Low floor tom": -16
+        },
+        "loops": {
+        }
+    },
+    "bass_identifiers": ["Bass"],
+    "tonal_identifiers": ["1note", "2note", "tonal"],
+    "mode_strength_threshold": 0.3,
+    "metadata_names": {
+        "aaf": "aafMetadata",
+        "loudness_lufs": "sampleLufs",
+        "loudness_db": "rmsDbTotal",
+        "tags_parent": "tags",
+        "tags_instruments": "instrument",
+        "tags_attributes": "musical",
+        "tags_genres": "genre",
+        "id": "id",
+        "root": "rootNote",
+        "scale": "chordType"
+    },
+    "same_sample_block_count": {
+        "loop": 15,
+        "oneshot": 3
+    }
+}
